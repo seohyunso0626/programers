@@ -1,0 +1,7 @@
+answer = 0
+def DFS(result, numbers, target, idx):
+    global answer
+
+def solution(numbers, target):
+    DFS(0, numbers, target, 0)
+    return answer
